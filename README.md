@@ -6,6 +6,7 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
+| [LLM-Based Knowledge Extraction Pipeline (Master's Thesis)](https://github.com/marwahmh/TriplesExtractionFromWebLLMs)) | Research internship at LISN & Université Paris-Saclay on extracting knowledge graphs from unstructured web content: schema.org-guided triple extraction, knowledge graph construction, and custom evaluation benchmark | LLMs, prompt engineering, knowledge graphs, schema.org |
 | [PostgreSQL Extension for DNA Analysis](https://github.com/marwahmh/PostDNA) | Custom extension for efficient storage, indexing, and analysis of DNA sequences | PostgreSQL, C |
 | [Root Node Prediction in Syntactic Dependency Trees](https://github.com/marwahmh/UPC-ML-Challenge) | ML modelling to predict root nodes in dependency trees | Python, scikit-learn |
 | [Research Publication Knowledge Graph](https://github.com/marwahmh/SDM_Lab2) | An RDF-based knowledge graph for modeling academic publications | Python, RDFLib |
