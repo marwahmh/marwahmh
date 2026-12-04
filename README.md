@@ -6,7 +6,7 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [LLM-Based Knowledge Extraction Pipeline (Master's Thesis)](https://github.com/marwahmh/TriplesExtractionFromWebLLMs)) | Research internship at LISN & Université Paris-Saclay on extracting knowledge graphs from unstructured web content: schema.org-guided triple extraction, knowledge graph construction, and custom evaluation benchmark | LLMs, prompt engineering, knowledge graphs, schema.org |
+| [LLM-Based Knowledge Extraction Pipeline (Master's Thesis)](https://github.com/marwahmh/TriplesExtractionFromWebLLMs) | Research internship at LISN & Université Paris-Saclay on extracting knowledge graphs from unstructured web content: schema.org-guided triple extraction, knowledge graph construction, and custom evaluation benchmark | LLMs, prompt engineering, knowledge graphs, schema.org |
 | [PostgreSQL Extension for DNA Analysis](https://github.com/marwahmh/PostDNA) | Custom extension for efficient storage, indexing, and analysis of DNA sequences | PostgreSQL, C |
 | [Fine-Grained Bird Species Classification](https://github.com/marwahmh/Birds_Image_Classification) |  a fine-grained classifier under data scarcity (~60 images/class) using CNNs and vision transformers with self-supervised transfer learning and multi-model ensembling. | Python, PyTorch, CNNs, DINOv2 |
 | [Root Node Prediction in Syntactic Dependency Trees](https://github.com/marwahmh/UPC-ML-Challenge) | ML modelling to predict root nodes in dependency trees | Python, scikit-learn |
